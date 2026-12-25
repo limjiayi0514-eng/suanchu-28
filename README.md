@@ -1,32 +1,37 @@
 # 算出二十八 · 四张牌合出 28
 
-一个一个人做的小游戏：**四张数字牌，用加减乘除合出 28**。每赢一局，王子就沿二十级台阶向公主靠近一级。
+一个人做的小游戏：**四张数字牌，用加减乘除合出 28**。每赢一局，王子就沿二十级台阶向公主靠近一级。
 
-## 直接玩
+## 下载
 
-- 网页版（手机/电脑都能开）：<https://4mrr34u6hh2zc.doubao.link/app/app_17m64mznej9>
-- 安卓 APK：<https://4mrr34u6hh2zc.doubao.link/app/app_17m5ns05upm>
-- Windows 安装版：<https://4mrr34u6hh2zc.doubao.link/app/app_17m9eua7z2r>
+**安卓 APK（1.5 MB，Android 5.0+，无广告无内购不需联网）**
 
-## 这个仓库是什么
+👉 [Suanchu28-v1.4.apk](https://github.com/limjiayi0514-eng/suanchu-28/releases/download/v1.4/Suanchu28-v1.4.apk)
 
-`index.html` 就是这个游戏的公开官网，**单个文件，没有任何依赖**：下载下来双击就能打开，也可以放到任何静态托管上。
+也可以在 [Releases](../../releases) 页面里下载。
 
-包含：40 秒玩法说明、出牌规则、二十级台阶的故事线、下载入口、常见问题。
+**在线试玩**：<https://4mrr34u6hh2zc.doubao.link/app/app_17m5ns05upm>
+**Windows 安装版**：<https://4mrr34u6hh2zc.doubao.link/app/app_17m9eua7z2r>
 
-## 本地打开
+## 官网
 
-```bash
-# 直接双击 index.html 即可，或者
-python3 -m http.server 8000   # 然后打开 http://localhost:8000
-```
+`index.html` 就是游戏的公开官网，单个文件、零依赖：下载下来双击就能打开，也可以放到任何静态托管。
+
+在线版：<https://limjiayi0514-eng.github.io/suanchu-28/>
 
 ## 玩法
 
 1. 抽四张数字牌
 2. 用 `+ - × ÷` 和括号，让结果等于 **28**
-3. 牌必须全部用上，每张用一次
+3. 四张牌必须全部用上，每张只用一次
 4. 赢一局，王子上一级台阶；上到顶层，见到公主
+
+## 文件说明
+
+| 文件 | 说明 |
+|---|---|
+| `index.html` | 官网（单文件，含玩法、故事、下载） |
+| `Suanchu28-v1.4.apk` | 安卓安装包，与 Releases 里同一个文件 |
 
 ## License
 
